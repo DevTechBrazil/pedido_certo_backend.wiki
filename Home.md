@@ -11,3 +11,11 @@ Welcome to the pedido_certo_backend wiki!
 * [Documentação das APIs Postman](https://github.com/DevTechBrazil/pedido_certo_backend/wiki/Criar-testes-das-APIs-no-Postman)
 * [Documentação das APIs com Swagger](https://github.com/DevTechBrazil/pedido_certo_backend/wiki/Criar-documenta%C3%A7%C3%A3o-das-APIs-com-swagger)
 * [Testes das APIs no Postman ](https://github.com/DevTechBrazil/pedido_certo_backend/wiki/Criar-testes-das-APIs-no-Postman)
+
+## Time
+
+:person_in_tuxedo: [Ebolzan](../../../../ebolzan)<br>
+:person_in_tuxedo: [leoalmeidasa](../../../../leoalmeidasa)<br>
+:person_in_tuxedo: [LucianoPaulista](../../../../LucianoPaulista)<br>
+:person_in_tuxedo: [nicolasbraz](../../../../nicolasbraz)<br>
+:person_in_tuxedo: [osksergio](../../../../osksergio)<br>
